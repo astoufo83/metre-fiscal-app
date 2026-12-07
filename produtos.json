@@ -12,7 +12,7 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "5.101",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável (Tributação normal)",
     "status": "Ativo",
     "notas": "Extrato/preparado à base de café extraído no local."
@@ -30,7 +30,7 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "5.101",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Bebida preparada no balcão da lanchonete."
@@ -48,7 +48,7 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "5.101",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Dose fracionada servida para consumo imediato."
@@ -66,7 +66,7 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "5.101",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Botão genérico para sucos espremidos/misturas de frutas."
@@ -84,7 +84,7 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "5.101",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Suco reconstituído na refresqueira."
@@ -102,10 +102,28 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "5.101",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Produção culinária interna servida aos clientes."
+  },
+  {
+    "id": "bolo-confeiteira-evento",
+    "nome": "Bolo Inteiro / Fatia (Encomenda sem NF)",
+    "categoria": "Sobremesas",
+    "grupo": "Produção Própria",
+    "tipo": "04 - Produto Acabado",
+    "ncm": "1905.90.90",
+    "cClassTrib": "200047 - Serviço de alimentação em restaurantes e estabelecimentos similares",
+    "icmsCst": "000 - Tributado Integralmente",
+    "icmsAliq": "8,40%",
+    "cest": "Não preencher (Em branco)",
+    "mva": "0.00",
+    "cfop": "5.101",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
+    "naturezaReceita": "Não aplicável (Tributação normal)",
+    "status": "Ativo",
+    "notas": "Bolo de confeiteira sem NF vendido inteiro ou fatiado para consumo no salão. Tributar integralmente a 8,40% (sem ST e sem CEST)."
   },
   {
     "id": "gelo-consumo",
@@ -120,7 +138,7 @@
     "cest": "Não preencher (Em branco)",
     "mva": "0.00",
     "cfop": "Não se aplica (Não vendido)",
-    "pisCofins": "PIS E: 70 / S: 04 (ou E: 98 / S: 49)",
+    "pisCofins": "CST 49 SAIDA / CST 98 ENTRADA (ou 04/70)",
     "naturezaReceita": "Não aplicável",
     "status": "Não Vendido (Vermelho)",
     "notas": "Representa 90% do volume. Custo absorvido nas refeições e bebidas."
@@ -138,7 +156,7 @@
     "cest": "03.001.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 70 (0.00) / S: 04 (0.00) - Cofins E: 70 (0.00) / S: 04 (0.00)",
+    "pisCofins": "CST 04 SAIDA / CST 70 ENTRADA (0.00 / 0.00)",
     "naturezaReceita": "Bebidas e gelo - Alíquota Zero / Monofásico",
     "status": "Ativo",
     "notas": "Venda de saco de gelo comprado fechado para levar."
@@ -156,7 +174,7 @@
     "cest": "17.031.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável (Tributação normal)",
     "status": "Ativo",
     "notas": "Abrange Pingo de Ouro, Doritos Dinamita, Torcida e extrusados de milho/trigo."
@@ -174,7 +192,7 @@
     "cest": "17.031.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Batatas preparadas/fritas em fatias prontas para consumo."
@@ -192,7 +210,7 @@
     "cest": "17.031.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Amendoins preparados torrados ou com casca crocante."
@@ -210,7 +228,7 @@
     "cest": "17.016.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Botão genérico para Trident, Mentos goma, Bubbaloo, etc."
@@ -228,7 +246,7 @@
     "cest": "17.017.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Botão genérico para confeitos, drops, pastilhas duras e balas."
@@ -246,7 +264,7 @@
     "cest": "17.049.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Massas alimentícias instantâneas revendidas na embalagem fechada."
@@ -264,7 +282,7 @@
     "cest": "17.031.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Wafers recheados/cobertos. No Lucro Presumido tributam normalmente PIS/COFINS."
@@ -282,7 +300,7 @@
     "cest": "23.001.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Picolés individuais de freezer (Kibon, Nestlé, Salada, etc.)."
@@ -300,7 +318,7 @@
     "cest": "21.111.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 50 (0.65) / S: 02 (0.65) - Cofins E: 50 (3.00) / S: 02 (3.00)",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
     "naturezaReceita": "Não aplicável",
     "status": "Ativo",
     "notas": "Isqueiros de bolso a gás não recarregáveis."
@@ -318,7 +336,7 @@
     "cest": "04.001.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 75 (0.00) / S: 05 (0.00) - Cofins E: 75 (0.00) / S: 05 (0.00)",
+    "pisCofins": "CST 05 SAIDA / CST 75 ENTRADA (0.00 / 0.00)",
     "naturezaReceita": "Cigarros, de fumo (tabaco) ou de seus sucedâneos",
     "status": "Ativo",
     "notas": "CST 05 libera a Natureza da Receita correta no Metre Sistemas."
@@ -336,9 +354,45 @@
     "cest": "13.004.00",
     "mva": "0.00",
     "cfop": "5.405",
-    "pisCofins": "PIS E: 70 (0.00) / S: 04 (0.00) - Cofins E: 70 (0.00) / S: 04 (0.00)",
+    "pisCofins": "CST 04 SAIDA / CST 70 ENTRADA (0.00 / 0.00)",
     "naturezaReceita": "Medicamentos - Alíquota Zero / Monofásico",
     "status": "Ativo",
     "notas": "Monofásico federal (Lei 10.147/2000). Alíquota zero de PIS/COFINS na saída."
+  },
+  {
+    "id": "carregador-veicular",
+    "nome": "Carregador Veicular / Tomada Celular",
+    "categoria": "Conveniência e Acessórios",
+    "grupo": "Revenda com ST",
+    "tipo": "00 - Mercadoria para Revenda",
+    "ncm": "8504.40.10",
+    "cClassTrib": "000001 - Situações tributadas integralmente pelo IBS e CBS",
+    "icmsCst": "Substituição Tributária (ST) - 260/060",
+    "icmsAliq": "0,00%",
+    "cest": "21.037.00",
+    "mva": "0.00",
+    "cfop": "5.405",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
+    "naturezaReceita": "Não aplicável (Tributação normal)",
+    "status": "Ativo",
+    "notas": "Carregadores eletrônicos possuem ST em MG (Protocolo ICMS 31/09)."
+  },
+  {
+    "id": "suporte-celular",
+    "nome": "Suporte de Celular (Plástico / Imã)",
+    "categoria": "Conveniência e Acessórios",
+    "grupo": "Revenda Tributada (Sem ST)",
+    "tipo": "00 - Mercadoria para Revenda",
+    "ncm": "3926.90.90",
+    "cClassTrib": "000001 - Situações tributadas integralmente pelo IBS e CBS",
+    "icmsCst": "200/000 - Tributado Integralmente",
+    "icmsAliq": "18,00%",
+    "cest": "Não preencher (Em branco)",
+    "mva": "0.00",
+    "cfop": "5.102",
+    "pisCofins": "CST 01 SAIDA / CST 50 ENTRADA (0.65 / 3.00)",
+    "naturezaReceita": "Não aplicável (Tributação normal)",
+    "status": "Ativo",
+    "notas": "Não sujeito à ST no varejo de MG. Ignorar CEST 28.038.00 ou 19.006.00 do fornecedor."
   }
 ]
